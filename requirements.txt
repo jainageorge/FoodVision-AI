@@ -1,0 +1,6 @@
+streamlit
+tensorflow==2.21.0
+numpy
+pillow
+matplotlib
+google-genai==2.12.1
